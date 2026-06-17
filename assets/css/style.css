@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Potta+One&display=swap');
+
+:root {
+    --font-family: "Poppins", sans-serif;
+    --second-family: "PT Sans", sans-serif;
+    --third-family: "Potta One", sans-serif;
+}
+
+.container {
+    margin: auto;
+
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+    color: none;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/*===============navbar start================*/
+#nav ul li a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 200%;
+    color: #353535;
+    text-transform: uppercase;
+    padding: 18px 22.5px;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 1px;
+    background-color: #353535;
+    bottom: 0;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s ease;
+}
+
+#nav ul li a:hover::after {
+    visibility: visible;
+    opacity: 1;
+    width: 100%;
+}
+
+/*===============navbar end===================*/
+/*=======hero start==========*/
+#hero .first h2 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    color: #353535;
+}
+
+#hero .first h1 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+}
+
+#hero .first p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+}
+
+#hero .first {
+    height: 100%;
+    align-items: center;
+}
+
+#hero .tag {
+    height: 100%;
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+#hero .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    padding: 10px 15px;
+    margin-top: 30px;
+}
+
+#hero .button-group {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+
+#hero .btn-talk {
+    background: #fc0;
+}
+
+#hero .btn-talk a {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 180%;
+    color: #fff;
+    text-decoration: none;
+
+}
+
+#hero .btn-cv {
+    background: transparent;
+    border: 1px solid #353535;
+}
+
+#hero .btn-cv a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration: none;
+}
+
+#hero .svg {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 20px;
+    margin-top: 86px;
+}
+
+#hero .svg h3 {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 180%;
+    color: #353535;
+}
+
+#hero .pond {
+    text-align: center;
+    margin-top: 10px;
+
+}
+
+#hero .img img {
+    width: 100%;
+    height: auto;
+}
+
+/*=============== hero end===========*/
+
+/*===============about==============*/
+#about .container {
+    background: linear-gradient(to right, #FFCC00, #FFF5CB);
+    margin-top: 100px;
+    position: relative;
+}
+
+
+
+#about .me h2 {
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 50px;
+    color: #353535;
+}
+
+#about .me {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#about .me p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 190%;
+    color: #353535;
+    padding-top: 40px;
+}
+
+#about .me a {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 180%;
+    color: #353535;
+    text-decoration: none;
+    margin-top: 30px;
+    padding: 17px 44px;
+    border: 1px solid #000;
+    display: inline-block;
+    max-width: max-content;
+}
+
+#about .img img {
+    width: 100%;
+    height: auto;
+}
+
+#about .row {
+    justify-content: space-between;
+
+}
+
+#about .half {
+    position: absolute;
+    bottom: 0px;
+    right: 60px;
+}
+
+
+
+
+/*============== about end==========*/
+
+/*=============card=================*/
+#card .frame img {
+    width: 78px;
+    display: block;
+    margin: 0 auto;
+    padding: 40px 0px 30px 0px;
+
+}
+
+#card .frame {
+    box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+    background: #fff;
+    text-align: center;
+   
+}
+
+#card .row {
+    margin-top: 120px;
+    padding: 0px 80px;
+    margin-bottom: 60px;
+   
+}
+
+#card .high h5 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 180%;
+    text-align: center;
+    color: #353535;
+}
+
+#card .high p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 190%;
+    text-align: center;
+    color: #7a7a7a;
+    padding-bottom: 55px;
+}
+
+
+/*=====================card end==========*/

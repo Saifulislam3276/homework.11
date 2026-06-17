@@ -1,0 +1,128 @@
+@media (max-width: 768px) {
+  #nav {
+    box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.1);
+    background: #fff;
+    padding: 15px;
+  }
+
+  .menu-bar {
+    border: none;
+    background-color: transparent;
+  }
+
+  .offcanvas {
+    max-width: 70%;
+  }
+
+  /*============= hero start=============*/
+  #hero .img img {
+    width: 100%;
+    height: auto;
+  }
+
+  #hero .first h2 {
+    font-size: 15px;
+
+  }
+
+
+  #hero .first h1 {
+    font-size: 35px;
+
+  }
+
+  #hero .first p {
+    font-size: 15px;
+  }
+
+  #hero .tag {
+    margin-top: 15px;
+  }
+
+  #hero .btn-talk a {
+    font-size: 13px;
+  }
+
+  #hero .btn-cv a {
+    font-size: 10px;
+  }
+
+  #hero .button {
+    padding: 5px 10px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+
+  #hero .svg {
+    margin-top: 30px;
+    gap: 20px;
+  }
+
+  #hero .svg h3 {
+    font-size: 18px;
+  }
+
+
+
+  /*=============== hero end=============*/
+
+  /*=============about===================*/
+  #about .container {
+    padding-left: 20px;
+    padding-right: 10px;
+    margin-top: 50px;
+
+  }
+
+  #about .me h2 {
+    font-size: 30px;
+
+  }
+
+  #about .me p {
+    font-size: 15px;
+    padding-top: 20px;
+  }
+
+  #about .me a {
+    font-size: 15px;
+    margin-top: 20px;
+    padding: 15px 25px;
+    margin-bottom: 20px;
+  }
+
+  .reverse-mobile {
+    display: flex;
+    flex-direction: column-reverse;
+    /* এর ফলে ইমেজ নিচে এবং টেক্সট উপরে চলে যাবে */
+  }
+
+
+  /*==============about end=================*/
+
+  /*=============card=================*/
+  #card .frame img {
+    padding: 30px 0px 30px 0px;
+
+  }
+
+
+  #card .row {
+    margin-top: 80px;
+    padding: 0px 40px;
+    margin-bottom: 40px;
+
+  }
+
+  #card .high h5 {
+    font-size: 20px;
+  }
+
+  #card .high p {
+    font-size: 14px;
+  }
+
+
+  /*=====================card end==========*/
+
+}
